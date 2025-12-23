@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS設計サンプル</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@4.0.1/destyle.min.css">
+  <link rel="stylesheet" href="./css/common.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header class="l-header">
+    <h1 class="c-site-title">CSS設計サンプル</h1>
+  </header>
+  <main class="l-main">
+    <section class="l-section">
+      <div class="l-wrapper">
+        <h2 class="c-section-title">
+          BEM/FLOCSS
+        </h2>
+        <dl class="c-code-sample">
+          <div class="c-code-sample__item">
+            <dt class="c-code-sample__label">悪い例</dt>
+            <dd class="c-paginate">
+              <a href="#" class="btn-prev">前へ</a>
+              <a href="#" class="btn-next">次へ </a>
+            </dd>
+          </div>
+          <div class="c-code-sample__item">
+            <dt class="c-code-sample__label">良い例</dt>
+            <dd class="c-paginate">
+              <a href="#" class="c-btn c-btn--prev">前へ</a>
+              <a href="#" class="c-btn c-btn--next">次へ</a>
+            </dd>
+          </div>
+        </dl>
+
+      </div>
+    </section>
+    <section class="l-section">
+      <div class="l-wrapper">
+        <h2 class="c-section-title">
+          コンポーネントを使い回す
+        </h2>
+        <dl class="c-code-sample">
+          <div class="c-code-sample__item">
+            <dt class="c-code-sample__label">送信ボタン</dt>
+            <dd>
+              <input type="submit" value="送信" class="c-btn c-btn--submit">
+            </dd>
+          </div>
+          <div class="c-code-sample__item">
+            <dt class="c-code-sample__label">大きいボタン・小さいボタン</dt>
+            <dd>
+              <a href="#" class="c-btn c-btn--lg">大きい</a>
+              <a href="#" class="c-btn c-btn--sm">小さい</a>
+            </dd>
+          </div>
+          <div class="c-code-sample__item">
+            <dt class="c-code-sample__label">非活性ボタン</dt>
+            <dd>
+              <input type="submit" value="送信" class="c-btn c-btn--disabled" disabled>
+            </dd>
+          </div>
+      </div>
+    </section>
+  </main>
+  <footer class="l-footer">
+    <small>&copy; Yusuke Fukumoto</small>
+  </footer>
+</body>
+
+</html>
